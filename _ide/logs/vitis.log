@@ -1,0 +1,43 @@
+09:33:00 INFO  : updated workspace path: C:\Users\Joshua\Documents\College\ECE230L\Week_10_Lab_Files
+09:33:01 INFO  : created .gitignore file for the project C:\Users\Joshua\Documents\College\ECE230L\Week_10_Lab_Files
+09:34:29 INFO  : [INFO]: Initializing repositories
+09:34:29 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:34:29 INFO  : Successfully created repository data at C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua9796528256812245778
+09:34:29 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua15849400431899813244 -r C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua9796528256812245778\.repo.yaml
+09:34:30 INFO  : Embedded Template List generated successfully
+09:34:30 INFO  : cmd.exe, /C, empyro.bat repo -st   D:\Xilinx\2025.1\Vitis\data\embeddedsw
+09:34:34 INFO  : [INFO]: Initializing repositories
+09:34:34 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:34:34 INFO  : Successfully created repository data at C:\Users\Joshua\Documents\College\ECE230L\Week_10_Lab_Files/_ide\.wsdata
+09:34:34 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua5333373951908850877 -r C:\Users\Joshua\Documents\College\ECE230L\Week_10_Lab_Files\_ide\.wsdata\.repo.yaml
+09:34:34 INFO  : Embedded Template List generated successfully
+09:34:34 INFO  : cmd.exe, /C, empyro.bat repo -st  D:\Xilinx\2025.1\Vitis\data\embeddedsw
+09:34:38 INFO  : [INFO]: Initializing repositories
+09:34:38 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:34:38 INFO  : Successfully created repository data at C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua16793112106548728279
+09:34:38 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua10579788367255958499 -r C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua16793112106548728279\.repo.yaml
+09:34:39 INFO  : Embedded Template List generated successfully
+09:34:39 INFO  : cmd.exe, /C, empyro.bat repo -st  D:\Xilinx\2025.1\Vitis\data\embeddedsw
+09:34:42 INFO  : [INFO]: Initializing repositories
+09:34:42 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:34:42 INFO  : Successfully created repository data at C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua17242863417262363611
+09:34:42 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua8470676048835810450 -r C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua17242863417262363611\.repo.yaml
+09:34:43 INFO  : Embedded Template List generated successfully
+09:34:43 INFO  : cmd.exe, /C, empyro.bat repo -st  D:\Xilinx\2025.1\Vitis\data\embeddedsw
+09:34:46 INFO  : [INFO]: Initializing repositories
+09:34:46 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:34:46 INFO  : Successfully created repository data at C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua10798008712421013179
+09:34:46 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua964699452720209 -r C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua10798008712421013179\.repo.yaml
+09:34:47 INFO  : Embedded Template List generated successfully
+09:34:47 INFO  : cmd.exe, /C, empyro.bat repo -st  D:\Xilinx\2025.1\Vitis\data\embeddedsw
+09:34:50 INFO  : [INFO]: Initializing repositories
+09:34:50 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:34:50 INFO  : Successfully created repository data at C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua11221388481692571907
+09:34:50 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua5592806704893276329 -r C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua11221388481692571907\.repo.yaml
+09:34:51 INFO  : Embedded Template List generated successfully
+09:34:51 INFO  : cmd.exe, /C, empyro.bat repo -st  D:\Xilinx\2025.1\Vitis\data\embeddedsw
+09:34:54 INFO  : [INFO]: Initializing repositories
+09:34:54 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+09:34:54 INFO  : Successfully created repository data at C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua11854217863131720398
+09:34:54 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua17480918675108909991 -r C:\Users\Joshua\AppData\Local\Temp\rigel_lopper_Joshua11854217863131720398\.repo.yaml
+09:34:55 INFO  : Embedded Template List generated successfully
